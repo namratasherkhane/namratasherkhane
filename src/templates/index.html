@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nimbus BFSI Social Agent</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-mark">Nimbus</div>
+                <span class="brand-subtitle">Content Agent</span>
+            </div>
+            <nav class="nav">
+                <a class="nav-item active" href="#">Home</a>
+                <a class="nav-item" href="#">Content Generator</a>
+                <a class="nav-item" href="#">Validation</a>
+                <a class="nav-item" href="#">My Drafts</a>
+                <a class="nav-item" href="#">About</a>
+            </nav>
+            <div class="sidebar-card">
+                <h4>Configuration</h4>
+                <p>Company</p>
+                <strong>FinanceHub Bank</strong>
+                <p>Industry</p>
+                <strong>BFSI</strong>
+                <p>Product</p>
+                <strong>Personal Loan</strong>
+            </div>
+            <div class="sidebar-card tips">
+                <h4>Tips</h4>
+                <ul>
+                    <li>Be specific about the offer and timing.</li>
+                    <li>Use trusted language and compliance-safe claims.</li>
+                    <li>Add a clear CTA and eligibility cue.</li>
+                </ul>
+            </div>
+        </aside>
+
+        <div class="content">
+            <header class="page-header">
+                <div class="header-content">
+                    <p class="eyebrow">✨ AI-POWERED</p>
+                    <h1>Content Generator</h1>
+                    <p class="subtitle">Create compelling social posts for BFSI loan products with grounded AI intelligence</p>
+                </div>
+            </header>
+
+            <main class="page-main">
+                <form id="agentForm" class="form-layout">
+                    <section class="card section-card card-purple">
+                        <div class="section-head">
+                            <div class="section-icon">📝</div>
+                            <div class="section-title">
+                                <h2>Campaign Details</h2>
+                                <p class="section-subtitle">Define your campaign basics</p>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="campaignName">Campaign Name</label>
+                                <input type="text" id="campaignName" name="campaignName" placeholder="Festive Flex Loans" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="request">Campaign Brief</label>
+                            <textarea
+                                id="request"
+                                name="request"
+                                placeholder="e.g., Promote festive season loan tips with transparent fees"
+                                required
+                                rows="4"
+                            ></textarea>
+                        </div>
+                    </section>
+
+                    <section class="card section-card card-blue">
+                        <div class="section-head">
+                            <div class="section-icon">🎯</div>
+                            <div class="section-title">
+                                <h2>Target Configuration</h2>
+                                <p class="section-subtitle">Choose your audience & tone</p>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="audience">Target Audience</label>
+                                <select id="audience" name="audience">
+                                    <option value="young-professionals">Young professionals (25-35)</option>
+                                    <option value="millennials">Urban millennials</option>
+                                    <option value="gen-z">Gen-Z professionals</option>
+                                    <option value="salaried">Salaried professionals</option>
+                                    <option value="self-employed">Self-employed</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="tone">Content Tone</label>
+                                <select id="tone" name="tone">
+                                    <option value="professional">Professional</option>
+                                    <option value="empathetic">Empathetic</option>
+                                    <option value="confident">Confident</option>
+                                    <option value="educational">Educational</option>
+                                    <option value="conversational">Conversational</option>
+                                </select>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="card section-card card-green">
+                        <div class="section-head">
+                            <div class="section-icon">🚀</div>
+                            <div class="section-title">
+                                <h2>Platform Selection</h2>
+                                <p class="section-subtitle">Select channels & preferences</p>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="platform">Platform</label>
+                                <select id="platform" name="platform" required>
+                                    <option value="linkedin">LinkedIn</option>
+                                    <option value="instagram">Instagram</option>
+                                    <option value="x">X (Twitter)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="length">Length</label>
+                                <select id="length" name="length">
+                                    <option value="short">Short & punchy</option>
+                                    <option value="standard">Standard</option>
+                                    <option value="detailed">Detailed</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="checkbox-row">
+                            <label><input type="checkbox" id="includeCta" checked> Include Call-to-Action</label>
+                            <label><input type="checkbox" id="autoValidate" checked> Auto-validate after generation</label>
+                            <label><input type="checkbox" id="includeNews" checked> Include industry trends & news</label>
+                        </div>
+                    </section>
+
+                    <section class="card section-card card-orange">
+                        <div class="section-head">
+                            <div class="section-icon">⚙️</div>
+                            <div class="section-title">
+                                <h2>Content Options</h2>
+                                <p class="section-subtitle">Fine-tune your message</p>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="objective">Objective</label>
+                                <select id="objective" name="objective">
+                                    <option value="lead-gen">Lead generation</option>
+                                    <option value="education">Financial education</option>
+                                    <option value="trust">Trust + credibility</option>
+                                    <option value="product">Product highlight</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="product">Product Focus</label>
+                                <select id="product" name="product">
+                                    <option value="personal">Personal loan</option>
+                                    <option value="home-equity">Home equity top-up</option>
+                                    <option value="festival">Festival financing</option>
+                                    <option value="education">Education loan</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cta">CTA Style</label>
+                                <select id="cta" name="cta">
+                                    <option value="check-rate">Check your rate</option>
+                                    <option value="eligibility">Start eligibility</option>
+                                    <option value="learn-more">Learn more</option>
+                                    <option value="download">Download the app</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="compliance">Compliance Emphasis</label>
+                                <select id="compliance" name="compliance">
+                                    <option value="standard">Standard</option>
+                                    <option value="high">High (disclaimers + checks)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </section>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">✨ Generate Campaign Content</button>
+                        <button type="button" id="clearBtn" class="btn-secondary">🔄 Clear Form</button>
+                    </div>
+                </form>
+
+                <section id="outputSection" class="output-section" style="display: none;">
+                    <h2>Generated Content</h2>
+                    <div id="output" class="output-box">
+                        <pre id="outputContent"></pre>
+                    </div>
+                    <button id="resetBtn" class="btn-secondary">New Request</button>
+                </section>
+
+                <section id="loadingSection" class="loading-section" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Generating content with Foundry...</p>
+                </section>
+
+                <section id="errorSection" class="error-section" style="display: none;">
+                    <h3>Error</h3>
+                    <p id="errorMessage"></p>
+                    <button id="errorCloseBtn" class="btn-secondary">Dismiss</button>
+                </section>
+
+                <section class="info-grid">
+                    <div class="info-card">
+                        <h4>📈 Workflow</h4>
+                        <p>Capture the campaign brief, ground on data, generate compliant variants.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>📚 Data Sources</h4>
+                        <p>Brand guidelines, industry trends, and platform prompts from your data vault.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>✅ Compliance</h4>
+                        <p>No guaranteed approvals, clear eligibility checks, and transparent language.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🌐 Channels</h4>
+                        <p>Optimized for LinkedIn, Instagram, and X with precise length controls.</p>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
